@@ -1,0 +1,42 @@
+{
+  "recipes": [
+	{
+	  "id": "jam_bread_basic",
+	  "name": "Jam Bread",
+	  "display_name": "Jam Bread",
+	  "description": "Simple bread with jam spread on top - a quick and sweet snack.",
+	  "memory_text": "I remember making this for breakfast every morning before school. Grandma would always cut the bread fresh and let me choose the jam.",
+
+	  "cooking_method_id": "cutting_board",
+	  "required_ingredient_ids": ["bread", "jam"],
+
+	  "difficulty": "easy",
+	  "chapter": 1,
+
+	  "is_upgradable": true,
+	  "upgrade_recipe_id": "jam_bread_deluxe",
+	  "upgrade_hint": "Try adding butter for a richer, creamier flavor!",
+	  "upgrade_required_ingredient": "butter",
+
+	  "image_path": "res://Assets/Recipes/jam_bread.jpg"
+	},
+	{
+	  "id": "jam_bread_deluxe",
+	  "name": "Buttered Jam Bread",
+	  "display_name": "Deluxe Jam Bread",
+	  "description": "Jam bread with rich creamy butter - grandma's special version!",
+	  "memory_text": "On special occasions, grandma would add a thick layer of butter under the jam. 'Everything is better with butter,' she'd say with a wink.",
+
+	  "cooking_method_id": "cutting_board",
+	  "required_ingredient_ids": ["bread", "jam", "butter"],
+
+	  "difficulty": "easy",
+	  "chapter": 2,
+
+	  "is_upgrade_of": "jam_bread_basic",
+	  "is_upgradable": false,
+
+	  "image_path": "res://Assets/Recipes/jam_bread_deluxe.jpg"
+	}
+  ]
+}

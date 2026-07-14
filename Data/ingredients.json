@@ -1,0 +1,44 @@
+{
+  "ingredients": [
+	{
+	  "id": "bread",
+	  "name": "Bread",
+	  "display_name": "Fresh Bread",
+	  "description": "Soft, homemade bread with a golden crust",
+	  "category": "grain",
+	  "icon_path": "res://Assets/Ingredients/bread.jpg",
+	  "unlock_condition": {
+		"type": "default",
+		"chapter": 1,
+		"unlocked_by_default": true
+	  }
+	},
+	{
+	  "id": "jam",
+	  "name": "Jam",
+	  "display_name": "Strawberry Jam",
+	  "description": "Sweet homemade strawberry jam",
+	  "category": "sweet",
+	  "icon_path": "res://Assets/Ingredients/jam.jpg",
+	  "unlock_condition": {
+		"type": "default",
+		"chapter": 1,
+		"unlocked_by_default": true
+	  }
+	},
+	{
+	  "id": "butter",
+	  "name": "Butter",
+	  "display_name": "Creamy Butter",
+	  "description": "Rich, creamy butter from the farm",
+	  "category": "dairy",
+	  "icon_path": "res://Assets/Ingredients/butter.jpg",
+	  "unlock_condition": {
+		"type": "story",
+		"chapter": 2,
+		"unlocked_by_default": false,
+		"unlock_trigger": "complete_first_recipe"
+	  }
+	}
+  ]
+}

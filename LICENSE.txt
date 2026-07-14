@@ -1,0 +1,5 @@
+Copyright (c) 2026 [Niculae Ana-Maria / Alina Enescu]
+
+All Rights Reserved.
+
+This repository and its contents may be viewed and examined for educational and portfolio purposes. However, no part of this code, assets, or accompanying materials may be used, reproduced, modified, distributed, or published in any form, for any purpose (commercial or personal), without explicit written permission from the copyright holder.
