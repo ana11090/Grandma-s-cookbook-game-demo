@@ -11,13 +11,21 @@ config_version=5
 [application]
 
 config/name="cooking game"
-run/main_scene="res://CookingScene.tscn"
 config/features=PackedStringArray("4.4", "C#", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [autoload]
 
 GameData="*res://Scripts/Managers/GameData.cs"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+display_server/driver.windows="windows"
 
 [dotnet]
 
