@@ -1,21 +1,106 @@
-[gd_scene load_steps=2 format=3 uid="uid://dg840bibwq2wa"]
+[gd_scene load_steps=13 format=3 uid="uid://dg840bibwq2wa"]
 
 [ext_resource type="Texture2D" uid="uid://bfo8a26tvl3c3" path="res://Assets/Background.png" id="1_2v58e"]
+[ext_resource type="Script" uid="uid://6fl3em2sgcak" path="res://Scripts/Data/Kitchen.cs" id="1_t2sl4"]
+[ext_resource type="Texture2D" uid="uid://ee8ryuchq1ln" path="res://Assets/Furniture/Shelf/shelf_body.png" id="2_q5vih"]
+[ext_resource type="Texture2D" uid="uid://cihlkburs7df" path="res://Assets/Furniture/Oven/tool_oven_closed.PNG" id="4_uxyhd"]
+[ext_resource type="Texture2D" uid="uid://dsupecs0pceyv" path="res://Assets/Furniture/Oven/tool_oven_opened.PNG" id="5_a5466"]
+[ext_resource type="Texture2D" uid="uid://blg0kni03q23p" path="res://Assets/Furniture/Oven/tool_oven_fire.PNG" id="6_a5466"]
+[ext_resource type="Texture2D" uid="uid://bmvjjh0s2i006" path="res://Assets/Furniture/BlueCabinet/furniture_shelf1_nodoors.PNG" id="7_yp2dn"]
+[ext_resource type="Texture2D" uid="uid://bagfoytww7oy1" path="res://Assets/Furniture/BlueCabinet/LeftDoor/furniture_shelf1_door_left_closed.PNG" id="8_0sqtt"]
+[ext_resource type="Texture2D" uid="uid://cod5acyp0pknr" path="res://Assets/Furniture/BlueCabinet/RightDoor/furniture_shelf1_door_right_closed.PNG" id="9_digll"]
+[ext_resource type="Texture2D" uid="uid://bvj41t6f7d161" path="res://Assets/Furniture/WallCabinet/furniture_shelf2_nodoors.PNG" id="10_0sqtt"]
+[ext_resource type="Texture2D" uid="uid://cxb12p31wk3qd" path="res://Assets/Furniture/WallCabinet/LeftDoor/furniture_shelf2_door_left_closed.PNG" id="11_57t66"]
+[ext_resource type="Texture2D" uid="uid://ccslvk7vw6qnr" path="res://Assets/Furniture/WallCabinet/RightDoor/furniture_shelf2_door_right_closed.PNG" id="12_mxqhq"]
 
-[node name="Kitchen" type="Control"]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="Kitchen" type="Node2D"]
+script = ExtResource("1_t2sl4")
 
-[node name="Background" type="TextureRect" parent="."]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(12, 0)
 texture = ExtResource("1_2v58e")
-expand_mode = 1
+centered = false
+
+[node name="ShelfBody" type="TextureButton" parent="."]
+offset_left = 3143.0
+offset_top = 498.0
+offset_right = 3705.0
+offset_bottom = 943.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("2_q5vih")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(3840, 540)
+limit_left = 0
+limit_top = 0
+limit_right = 7680
+limit_bottom = 1080
+
+[node name="Oven" type="TextureButton" parent="."]
+offset_left = 3570.0
+offset_top = 360.0
+offset_right = 4306.0
+offset_bottom = 1038.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("4_uxyhd")
+texture_pressed = ExtResource("5_a5466")
+
+[node name="FireStove" type="TextureButton" parent="."]
+offset_left = 3638.0
+offset_top = 334.0
+offset_right = 4108.0
+offset_bottom = 414.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("6_a5466")
+
+[node name="CabinetFolder" type="Node2D" parent="."]
+
+[node name="Cabinet" type="TextureButton" parent="CabinetFolder"]
+offset_left = 3953.0
+offset_top = 475.0
+offset_right = 5310.0
+offset_bottom = 1044.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("7_yp2dn")
+
+[node name="LeftDoor" type="TextureButton" parent="CabinetFolder"]
+offset_left = 3953.0
+offset_top = 475.0
+offset_right = 5310.0
+offset_bottom = 1044.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("8_0sqtt")
+
+[node name="RightDoor" type="TextureButton" parent="CabinetFolder"]
+offset_left = 3953.0
+offset_top = 478.0
+offset_right = 5310.0
+offset_bottom = 1047.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("9_digll")
+
+[node name="WallCabinetFolder" type="Node2D" parent="."]
+
+[node name="WallCabinet" type="TextureButton" parent="WallCabinetFolder"]
+offset_left = 2962.0
+offset_top = -7.0
+offset_right = 4063.0
+offset_bottom = 604.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("10_0sqtt")
+
+[node name="LeftDoor" type="TextureButton" parent="WallCabinetFolder"]
+offset_left = 2959.0
+offset_top = -6.0
+offset_right = 4060.0
+offset_bottom = 605.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("11_57t66")
+
+[node name="RightDoor" type="TextureButton" parent="WallCabinetFolder"]
+offset_left = 2961.0
+offset_top = -7.0
+offset_right = 4062.0
+offset_bottom = 604.0
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("12_mxqhq")
