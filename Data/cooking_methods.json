@@ -1,36 +1,28 @@
 {
   "cooking_methods": [
-	{
-	  "id": "cutting_board",
-	  "name": "Cutting Board",
-	  "display_name": "Cutting Board",
-	  "description": "For slicing, spreading, and preparing ingredients without cooking",
-	  "icon_path": "res://Assets/CookingMethods/cutting_board.jpg",
-	  "unlocked_by_default": true
-	},
-	{
-	  "id": "oven",
-	  "name": "Oven",
-	  "display_name": "Oven",
-	  "description": "For baking breads, cakes, and other delicious treats",
-	  "icon_path": "res://Assets/CookingMethods/oven.jpg",
-	  "unlocked_by_default": true
-	},
-	{
-	  "id": "pan",
-	  "name": "Pan",
-	  "display_name": "Frying Pan",
-	  "description": "For frying, sautéing, and pan-cooking ingredients",
-	  "icon_path": "res://Assets/CookingMethods/pan.jpg",
-	  "unlocked_by_default": true
-	},
-	{
-	  "id": "pot",
-	  "name": "Pot",
-	  "display_name": "Cooking Pot",
-	  "description": "For boiling, simmering, and making soups and stews",
-	  "icon_path": "res://Assets/CookingMethods/pot.jpg",
-	  "unlocked_by_default": true
-	}
+		{
+		  "id": "oven",
+		  "name": "Oven",
+		  "display_name": "Oven",
+		  "description": "For baking breads, cakes, and other delicious treats",
+		  "icon_path": "res://Assets/Furniture/Oven/tool_oven_closed.PNG",
+		  "unlocked_by_default": true
+		},
+		{
+		  "id": "pan",
+		  "name": "Pan",
+		  "display_name": "Frying Pan",
+		  "description": "For frying eggs, pancakes and toast",
+		  "icon_path": "res://Assets/Furniture/Oven/tool_pan.PNG",
+		  "unlocked_by_default": true
+		},
+		{
+		  "id": "pot",
+		  "name": "Pot",
+		  "display_name": "Cooking Pot",
+		  "description": "For boiling, simmering, and making soups",
+		  "icon_path": "res://Assets/CookingMethods/pot.jpg",
+		  "unlocked_by_default": false
+		}
   ]
 }

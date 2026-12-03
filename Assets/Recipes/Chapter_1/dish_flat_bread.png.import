@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bku6ujraelqjx"
-path="res://.godot/imported/jam.jpg-227ddf80d88c83148f2de29d1b0e73c7.ctex"
+uid="uid://bc2t4a4askojm"
+path="res://.godot/imported/dish_flat_bread.png-1fa4ef1e9835fc9f4cef971d4c3d7bfa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Ingredients/jam.jpg"
-dest_files=["res://.godot/imported/jam.jpg-227ddf80d88c83148f2de29d1b0e73c7.ctex"]
+source_file="res://Assets/Recipes/Chapter_1/dish_flat_bread.png"
+dest_files=["res://.godot/imported/dish_flat_bread.png-1fa4ef1e9835fc9f4cef971d4c3d7bfa.ctex"]
 
 [params]
 

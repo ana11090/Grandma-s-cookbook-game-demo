@@ -1,44 +1,88 @@
 {
   "ingredients": [
-	{
-	  "id": "bread",
-	  "name": "Bread",
-	  "display_name": "Fresh Bread",
-	  "description": "Soft, homemade bread with a golden crust",
-	  "category": "grain",
-	  "icon_path": "res://Assets/Ingredients/bread.jpg",
-	  "unlock_condition": {
-		"type": "default",
-		"chapter": 1,
-		"unlocked_by_default": true
-	  }
-	},
-	{
-	  "id": "jam",
-	  "name": "Jam",
-	  "display_name": "Strawberry Jam",
-	  "description": "Sweet homemade strawberry jam",
-	  "category": "sweet",
-	  "icon_path": "res://Assets/Ingredients/jam.jpg",
-	  "unlock_condition": {
-		"type": "default",
-		"chapter": 1,
-		"unlocked_by_default": true
-	  }
-	},
-	{
-	  "id": "butter",
-	  "name": "Butter",
-	  "display_name": "Creamy Butter",
-	  "description": "Rich, creamy butter from the farm",
-	  "category": "dairy",
-	  "icon_path": "res://Assets/Ingredients/butter.jpg",
-	  "unlock_condition": {
-		"type": "story",
-		"chapter": 2,
-		"unlocked_by_default": false,
-		"unlock_trigger": "complete_first_recipe"
-	  }
-	}
+		{
+		  "id": "flour",
+		  "name": "Flour",
+		  "display_name": "Flour",
+		  "description": "Soft white flour, the start of everything",
+		  "category": "basic",
+		  "icon_path": "res://Assets/Ingredients/Chapter_1/ingredient_flour.png",
+		  "unlock_condition": { "type": "default", "chapter": 1, "unlocked_by_default": true }
+		},
+		{
+		  "id": "water",
+		  "name": "Water",
+		  "display_name": "Water",
+		  "description": "Fresh, cold water",
+		  "category": "basic",
+		  "icon_path": "res://Assets/Ingredients/Chapter_1/ingredient_water.png",
+		  "unlock_condition": { "type": "default", "chapter": 1, "unlocked_by_default": true }
+		},
+		{
+		  "id": "salt",
+		  "name": "Salt",
+		  "display_name": "Salt",
+		  "description": "A pinch makes everything better",
+		  "category": "spice",
+		  "icon_path": "res://Assets/Ingredients/Chapter_1/ingredient_salt.png",
+		  "unlock_condition": { "type": "default", "chapter": 1, "unlocked_by_default": true }
+		},
+		{
+		  "id": "yeast",
+		  "name": "Yeast",
+		  "display_name": "Yeast",
+		  "description": "Makes the bread rise",
+		  "category": "basic",
+		  "icon_path": "res://Assets/Ingredients/Chapter_1/ingredient_yeast.png",
+		  "unlock_condition": { "type": "explore", "chapter": 1, "unlocked_by_default": false, "unlock_trigger": "found_yeast" }
+		},
+		{
+		  "id": "eggs",
+		  "name": "Eggs",
+		  "display_name": "Eggs",
+		  "id": "eggs",
+		  "name": "Eggs",
+		  "display_name": "Eggs",
+		  "description": "Fresh eggs",
+		  "category": "dairy",
+		  "icon_path": "res://Assets/Ingredients/Chapter_1/ingredient_eggs.png",
+		  "unlock_condition": { "type": "explore", "chapter": 1, "unlocked_by_default": false, "unlock_trigger": "found_eggs" }
+		},
+		{
+		  "id": "milk",
+		  "name": "Milk",
+		  "display_name": "Milk",
+		  "description": "Creamy fresh milk",
+		  "category": "dairy",
+		  "icon_path": "res://Assets/Ingredients/Chapter_1/ingredient_milk.png",
+ "unlock_condition": { "type": "explore", "chapter": 1, "unlocked_by_default": false, "unlock_trigger": "found_milk" }
+		},
+		{
+		  "id": "black_pepper",
+		  "name": "Black Pepper",
+		  "display_name": "Black Pepper",
+		  "description": "A little spicy kick",
+		  "category": "spice",
+		  "icon_path": "res://Assets/Ingredients/Chapter_1/ingredient_pepper.png",
+		  "unlock_condition": { "type": "explore", "chapter": 1, "unlocked_by_default": false, "unlock_trigger": "found_black_pepper" }
+		},
+		{
+		  "id": "sugar",
+		  "name": "Sugar",
+		  "display_name": "Sugar",
+		  "description": "Sweet white sugar",
+		  "category": "sweet",
+ "icon_path": "res://Assets/Ingredients/Chapter_1/ingredient_sugar.png",
+		  "unlock_condition": { "type": "explore", "chapter": 1, "unlocked_by_default": false, "unlock_trigger": "found_sugar" }
+		},
+		{
+		  "id": "bread",
+		  "name": "Bread",
+		  "display_name": "Bread",
+		  "description": "Crispy on the outside, fluffy on the inside",
+		  "category": "cooked",
+		  "icon_path": "res://Assets/Ingredients/Chapter_1/ingredient_bread.png",
+		  "unlock_condition": { "type": "cooked", "chapter": 1, "unlocked_by_default": false, "unlock_trigger": "cooked_bread" }
+		}
   ]
 }

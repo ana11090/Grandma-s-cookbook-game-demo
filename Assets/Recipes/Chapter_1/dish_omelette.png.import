@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbhirpxsbak8f"
-path="res://.godot/imported/bread.jpg-47f847641624588750ecee713df243a3.ctex"
+uid="uid://dgdv08ksgeqhd"
+path="res://.godot/imported/dish_omelette.png-4833717a77dc55d50e6125a20b53ca21.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Ingredients/bread.jpg"
-dest_files=["res://.godot/imported/bread.jpg-47f847641624588750ecee713df243a3.ctex"]
+source_file="res://Assets/Recipes/Chapter_1/dish_omelette.png"
+dest_files=["res://.godot/imported/dish_omelette.png-4833717a77dc55d50e6125a20b53ca21.ctex"]
 
 [params]
 

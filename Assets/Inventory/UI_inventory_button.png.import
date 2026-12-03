@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ngt4xrtistf5"
-path="res://.godot/imported/butter.jpg-680f0cb11e08101658bafca3f454f3c7.ctex"
+uid="uid://cpb1lry372sfm"
+path="res://.godot/imported/UI_inventory_button.png-959e79f6caff6457ae497bce4ffa3ade.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Ingredients/butter.jpg"
-dest_files=["res://.godot/imported/butter.jpg-680f0cb11e08101658bafca3f454f3c7.ctex"]
+source_file="res://Assets/Inventory/UI_inventory_button.png"
+dest_files=["res://.godot/imported/UI_inventory_button.png-959e79f6caff6457ae497bce4ffa3ade.ctex"]
 
 [params]
 

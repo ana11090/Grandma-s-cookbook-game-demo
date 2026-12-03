@@ -1,42 +1,84 @@
 {
   "recipes": [
-	{
-	  "id": "jam_bread_basic",
-	  "name": "Jam Bread",
-	  "display_name": "Jam Bread",
-	  "description": "Simple bread with jam spread on top - a quick and sweet snack.",
-	  "memory_text": "I remember making this for breakfast every morning before school. Grandma would always cut the bread fresh and let me choose the jam.",
-
-	  "cooking_method_id": "cutting_board",
-	  "required_ingredient_ids": ["bread", "jam"],
-
-	  "difficulty": "easy",
-	  "chapter": 1,
-
-	  "is_upgradable": true,
-	  "upgrade_recipe_id": "jam_bread_deluxe",
-	  "upgrade_hint": "Try adding butter for a richer, creamier flavor!",
-	  "upgrade_required_ingredient": "butter",
-
-	  "image_path": "res://Assets/Recipes/jam_bread.jpg"
-	},
-	{
-	  "id": "jam_bread_deluxe",
-	  "name": "Buttered Jam Bread",
-	  "display_name": "Deluxe Jam Bread",
-	  "description": "Jam bread with rich creamy butter - grandma's special version!",
-	  "memory_text": "On special occasions, grandma would add a thick layer of butter under the jam. 'Everything is better with butter,' she'd say with a wink.",
-
-	  "cooking_method_id": "cutting_board",
-	  "required_ingredient_ids": ["bread", "jam", "butter"],
-
-	  "difficulty": "easy",
-	  "chapter": 2,
-
-	  "is_upgrade_of": "jam_bread_basic",
-	  "is_upgradable": false,
-
-	  "image_path": "res://Assets/Recipes/jam_bread_deluxe.jpg"
-	}
+		{
+		  "id": "flat_bread",
+		  "name": "Flat Bread",
+		  "display_name": "Flat Bread",
+		  "description": "Simple bread with no yeast. Tasty, but not fluffy.",
+		  "memory_text": "My first dish! But why it's not fluffy?",
+		  "cooking_method_id": "oven",
+		  "required_ingredient_ids": ["flour", "water", "salt"],
+		  "difficulty": "easy",
+		  "chapter": 1,
+		  "is_upgradable": true,
+		  "upgrade_recipe_id": "bread",
+		  "upgrade_hint": "Maybe something else can help it rise?",
+		  "upgrade_required_ingredient": "yeast",
+		  "image_path": "res://Assets/Recipes/Chapter_1/dish_flat_bread.png"
+		},
+		{
+		  "id": "bread",
+		  "name": "Bread",
+		  "display_name": "Fluffy Bread",
+		  "description": "Crispy on the outside, fluffy on the inside.",
+		  "memory_text": "It smells so good and the texture is just how I remembered!",
+		  "cooking_method_id": "oven",
+		  "required_ingredient_ids": ["flour", "water", "salt", "yeast"],
+		  "difficulty": "easy",
+		  "chapter": 1,
+		  "is_upgrade_of": "flat_bread",
+		  "image_path": "res://Assets/Recipes/Chapter_1/dish_bread.png"
+		},
+		{
+		  "id": "omelette",
+		  "name": "Omelette",
+		  "display_name": "Omelette",
+		  "description": "Soft eggs with a little pepper.",
+		  "memory_text": "",
+		  "cooking_method_id": "pan",
+		  "required_ingredient_ids": ["eggs", "salt", "black_pepper"],
+		  "difficulty": "easy",
+		  "chapter": 1,
+		  "image_path": "res://Assets/Recipes/Chapter_1/dish_omelette.png"
+		},
+		{
+		  "id": "eggs_in_a_basket",
+		  "name": "Eggs in a Basket",
+		  "display_name": "Eggs in a Basket",
+		  "id": "eggs_in_a_basket",
+		  "name": "Eggs in a Basket",
+		  "display_name": "Eggs in a Basket",
+		  "description": "An egg fried inside a slice of bread.",
+		  "memory_text": "",
+		  "cooking_method_id": "pan",
+		  "required_ingredient_ids": ["bread", "eggs", "salt", "black_pepper"],
+		  "difficulty": "easy",
+		  "chapter": 1,
+		  "image_path": "res://Assets/Recipes/Chapter_1/dish_eggs_in_a_basket.png"
+		},
+		{
+		  "id": "pancakes",
+		  "name": "Pancakes",
+		  "display_name": "Thin Pancakes",
+		  "description": "Thin, soft pancakes.",
+		  "memory_text": "I always liked to eat the pancakes without jam or fruits. I remember grandma scolding me as I was eating them before she could add jam to them.",
+		  "cooking_method_id": "pan",
+		  "required_ingredient_ids": ["flour", "milk", "eggs", "sugar"],
+		  "difficulty": "easy",
+		  "chapter": 1,
+		  "image_path": "res://Assets/Recipes/Chapter_1/dish_flat_pancakes.png"
+		},
+		{
+		  "id": "flan",
+		  "name": "Flan",
+		  "display_name": "Flan",
+		  "description": "Creamy custard with burnt sugar caramel.",
+		  "memory_text": "",
+		  "cooking_method_id": "oven",
+		  "required_ingredient_ids": ["eggs", "milk", "sugar"],
+		  "difficulty": "easy",
+		  "chapter": 1,
+		  "image_path": "res://Assets/Recipes/Chapter_1/dish_flan.png"
+		}
   ]
 }

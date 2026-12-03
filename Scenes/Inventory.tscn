@@ -1,0 +1,221 @@
+[gd_scene load_steps=7 format=3 uid="uid://i1im3bhqi40i"]
+
+[ext_resource type="Texture2D" uid="uid://7nkysi2nxqdg" path="res://Assets/Inventory/UI_inventory_back.png" id="1_ersrd"]
+[ext_resource type="Script" uid="uid://dt3ag6kaxqqx5" path="res://Scenes/Inventory.cs" id="1_f1uin"]
+[ext_resource type="Texture2D" uid="uid://cpb1lry372sfm" path="res://Assets/Inventory/UI_inventory_button.png" id="2_1pi3o"]
+[ext_resource type="Texture2D" uid="uid://ca6umyl7v5fm" path="res://Assets/Inventory/UI_inventory_front.png" id="2_jbd0o"]
+[ext_resource type="Texture2D" uid="uid://cps1h77pu5lkv" path="res://Assets/Inventory/UI_inventory_detail.png" id="3_4v8qb"]
+[ext_resource type="Texture2D" uid="uid://de6fxcy3ddc73" path="res://Assets/Ingredients/Chapter_1/ingredient_flour.png" id="4_2hjaa"]
+
+[node name="Inventory" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_f1uin")
+
+[node name="Back" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+texture = ExtResource("1_ersrd")
+
+[node name="Button" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = -88.0
+offset_top = 47.0
+offset_right = 105.0
+offset_bottom = 143.0
+texture_normal = ExtResource("2_1pi3o")
+
+[node name="Front" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+texture = ExtResource("2_jbd0o")
+
+[node name="Slots" type="GridContainer" parent="."]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 155.0
+offset_right = 168.0
+offset_bottom = 195.0
+mouse_filter = 2
+columns = 4
+
+[node name="Slot1" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot2" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot3" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot4" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot5" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot6" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot7" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot8" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot9" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot10" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot11" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot12" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot13" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot14" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot15" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot16" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot17" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot18" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot19" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot20" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot21" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot22" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot23" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Slot24" type="TextureButton" parent="Slots"]
+custom_minimum_size = Vector2(159, 154)
+layout_mode = 2
+texture_normal = ExtResource("4_2hjaa")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Clip" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 212.0
+offset_top = -105.0
+offset_right = 676.0
+offset_bottom = 46.0
+mouse_filter = 2
+texture = ExtResource("3_4v8qb")
